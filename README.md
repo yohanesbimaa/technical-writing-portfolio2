@@ -23,17 +23,18 @@ Repo ini berisi contoh dokumen teknis dalam format **Markdown (.md)** yang bisa 
 ## 🔧 Tools & Format
 - **Markdown** (GitHub Flavored Markdown)  
 - **Mermaid Diagrams** untuk visualisasi alur kerja  
-- Bisa diexport ke **PDF** untuk distribusi offline  
+- Bisa diexport ke **PDF** untuk distribusi luring  
 
 ---
 
 ## 📌 Next Steps
 Rencana pengembangan repo ini:  
-- Tambah contoh API Documentation sederhana  
-- Tambah SOP lain dengan format lebih kompleks  
+- Menambahkan contoh API Documentation sederhana  
+- Menambahkan SOP lain dengan format lebih kompleks  
 - Integrasi dengan GitHub Pages untuk tampilan lebih interaktif  
 
 ---
 
 ## ✨ Notes
 Dokumen ini hanya contoh (dummy project), bukan SOP resmi dari institusi manapun.
+Silakan cek repo ini secara berkala untuk pembaruan lebih lanjut.
